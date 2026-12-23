@@ -1,0 +1,31 @@
+{
+  "name": "reclaim-disk-space",
+  "version": "1.0.0",
+  "description": "Agent skill: free disk space on a macOS dev machine by clearing regenerable caches, and asking before anything that might hold your work",
+  "bin": {
+    "reclaim-disk-space": "./bin/install.mjs"
+  },
+  "keywords": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "skills",
+    "installer"
+  ],
+  "author": "AMANi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AustineA/reclaim-disk-space"
+  },
+  "files": [
+    "bin/",
+    "skill/",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
